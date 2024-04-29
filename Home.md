@@ -1,0 +1,10 @@
+The `castings` toolkit is a python module designed to provide a simplified interface to `curses`.
+
+`curses` allows the programmer to work with the entire terminal/console window instead of outputting text one line at a time in a scrolling fashion.  We won't get into the history of `curses`, other than to point out that it contains the ability to adjust the baudrate to the speed of one of those old dialup modems where you picked up the phone, dialed the number, and then put the phone on a special cradle to actually LISTEN to the other computer.  While other options are available, it remains a popular library, in no small part because it is available to a wide variety of programming and scripting languages.
+
+That being said, it has the distinction of being very powerful, but not as intuitive as it could be, which this toolkit aims to correct (and hopefully just won't add another esoteric way of doing it), and it has some limitations that this toolkit will attempt to compensate for, most notably:
+
+* Any attempt to render text to a position outside the current bounds of the window results in a crash of `curses`.  `castings` compensates for this by simply blocking any attempt to output text outside the allowable area.
+* The bottom-rightmost position can only be written to using a specific function without causing a crash of `curses`. `castings` compensates for this, automatically intercepting and correcting output to that position.
+* the bounds of the window can, in many cases, be changed by the user resizing the window.  This can have catastrophic results for the current content of the screen in the best case scenario, but can result in a crash if the code doesn't know that the window has been resized and attempts to write outside of it.  `castings` monitors the size of the screen, and depending on configuration will either force the window to resume the original size or adjust the contents to the new screen, and then recreate the contents of the screen automatically.  
+
