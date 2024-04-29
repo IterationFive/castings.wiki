@@ -26,6 +26,8 @@ The object class `Ward` is the parent class of pretty much every class in `casti
 
 Each ward either has its own specified size, or configuration for how it can be sized externally.
 
+Wards can either output content themselves or act as a container.  
+
 # Containers
 
 The `Container` class is a child of the ward class, but its objects manage the size and position of a group of other wards, arranging them either horizontally or vertically within its boundaries.  An object of this class can be contained within another ojbect of this class.  
