@@ -34,12 +34,13 @@ The named glammers of a container are available to any wards it contains, but ca
 
 # Screens
 
-An object of the `Screen` class, in addition to being a child of the container class, initializes the `curses` environment, creates and manages the libraries of colors, attributes, [[glyphs]], and [[keys]], handles keyboard input, and manages `Window` objects (see below).
+An object of the `Screen` class, in addition to being a container, initializes the `curses` environment, manages the main `curses` screen, creates and manages the libraries of colors, attributes, [[glyphs]], and [[keys]], handles keyboard input, and manages `Window` objects (see below).
 
 The named glammers of a screen are available globally, but can overriden at the container, window, or ward level.
 
 # Windows
 
-Objects of the `Window` class can be overlaid on top of the screen (or other windows), covering the whole screen or just one section of it, and then hidden.  
+An object of the `Window` class creates and manages a curses window, which can be overlaid on top of the screen or another window, and then hidden.
+
 
 
