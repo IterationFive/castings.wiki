@@ -1,4 +1,4 @@
-To understand `castings`, you have to understand four things: [[glammer]], [[Wards|Ward]]. [[Containers|Container]][[Screens|Screen]],  and [[Windows|Window]].
+To understand `castings`, you have to understand four things: [[glammer]], [[Wards|Ward]]. [[Containers|Container]], [[Screens|Screen]],  and [[Windows|Window]].
 
 # The Components
 
