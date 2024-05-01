@@ -46,6 +46,4 @@ The named glammers of a screen are available globally, but can overriden at the 
 
 An object of the `Window` class creates and manages a curses window, which can be overlaid on top of the screen or another window, and then hidden.
 
-# The Assembly
-
-[[>> Screens|Tutorial 1: Screens]]
+[[>> 1: The Screen|Tutorial 1: The Screen]]
