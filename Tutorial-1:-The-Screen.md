@@ -40,11 +40,4 @@ This is basically a pause command.  In this case we've told it to wait for 15000
 
 This shuts down the curses environment and returns you to the console/command window.  In this case, it means that we're done with the program, and it will exit, but if you wanted to drop out to the console to, for example, dump a log file to the screen, you could return to the application by running `screen.show()`.
 
-
-
-
-
-
-
-`screen.nap(15000)`
-
+[[<< Introduction|Tutorial 0: Introduction]] [[Layout >>|Tutorial 2: Layout]]
